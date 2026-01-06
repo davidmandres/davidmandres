@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🔭 I’m currently working on a finance start up!
+- 🌱 I’m currently learning quantitative finance (math, programming, finance, etc.)
